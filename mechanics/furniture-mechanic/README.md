@@ -110,7 +110,7 @@ myitem:
 #### Scale
 
 The `scale`-property is a way to scale the furniture.\
-It has a `x`, `y` and `z` property for scaling on each axis. Config should look like this:
+It has a `x`, `y` and `z` property for scaling on each axis, or a single value to scale all three evenly. Config should look like this:
 
 ```yaml
 myitem:
@@ -136,7 +136,9 @@ myitem:
 
 #### Offset Against Blocks
 
-The `offset_against_blocks`-property decides whether furniture placed against a non-full block, like a slab or carpet, is offset to sit on top of it instead of clipping into it. Defaults to `true`.
+The `offset_against_blocks`-property decides whether furniture placed against a non-full block, like a slab, carpet or fence, is offset to sit flush against it instead of clipping into it. Defaults to `true`.\
+This works on every side, so wall and ceiling furniture sits flush too, with its hitboxes, seats and text following the model.\
+Furniture with barrier-hitboxes is never offset, as barriers have to stay on the block grid.
 
 ```yaml
 myitem:
@@ -304,7 +306,7 @@ myitem:
 
 Lets players see where a furniture will be placed before placing it.\
 While holding the furniture, sneak while standing on the ground to show a semi-transparent preview where you are looking.\
-It is tinted green when it can be placed there and red when it cannot.\
+It glows green when it can be placed there and red when it cannot, which `glow_color` lets you change.\
 Scroll to rotate the preview, and sneak again to exit.
 
 Enable it for a single furniture with `preview_placement: true`, or use the section to also change the other options:
@@ -316,6 +318,9 @@ myitem:
       preview_placement:
         opacity: 0.4               # 1 leaves the preview solid
         require_permission: false
+        glow_color:
+          placeable: "#55FF55"
+          blocked: "#FF5555"
 ```
 
 The defaults for all furniture are set in `mechanics.yml`:
@@ -326,7 +331,13 @@ furniture:
     enabled: false
     opacity: 0.4
     require_permission: false
+    glow_color:
+      placeable: "#55FF55"
+      blocked: "#FF5555"
 ```
+
+`glow_color` only uses the RGB part of a color.\
+Set `placeable` or `blocked` to `false` to turn off that glow, or `glow_color: false` to turn off both.
 
 With `require_permission` enabled, players need `nexo.furniture.preview_placement`, or `nexo.furniture.preview_placement.<itemid>` for a single furniture.\
 The action-bar hint shown while previewing is the `mechanics.furniture_preview` message in your language-file.

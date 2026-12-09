@@ -47,6 +47,7 @@ templates:
       - other_template
     path: ""              # Optional: custom path to the pack folder or zip
                           # Defaults to plugins/Nexo/pack/template_packs/<id>
+    priority: 0           # Higher is applied on top, the main Nexo pack is 0
   other_template:
     required: false
     default: false
@@ -58,7 +59,7 @@ menu:
 
 ### Template options
 
-<table><thead><tr><th width="148">Option</th><th width="117">Type</th><th width="108">Default</th><th>Description</th></tr></thead><tbody><tr><td><code>required</code></td><td>boolean</td><td><code>false</code></td><td>Always sent to every player; cannot be toggled off</td></tr><tr><td><code>default</code></td><td>boolean</td><td><code>false</code></td><td>Enabled by default for players who have never toggled it</td></tr><tr><td><code>conflicts_with</code></td><td>string or list</td><td><code>[]</code></td><td>IDs of templates to disable when this one is enabled</td></tr><tr><td><code>path</code></td><td>string</td><td><code>""</code></td><td>Path to the pack. Accepts absolute paths, paths relative to <code>template_packs/</code>, or paths relative to the Nexo data folder. Defaults to <code>template_packs/&#x3C;id></code></td></tr><tr><td><code>empty</code></td><td>boolean</td><td><code>false</code></td><td>The template has no pack and sends nothing. Useful as a "none" option in a cycle, or as a setting read through <code>%nexo_multipack_&#x3C;id>%</code></td></tr></tbody></table>
+<table><thead><tr><th width="148">Option</th><th width="117">Type</th><th width="108">Default</th><th>Description</th></tr></thead><tbody><tr><td><code>required</code></td><td>boolean</td><td><code>false</code></td><td>Always sent to every player; cannot be toggled off</td></tr><tr><td><code>default</code></td><td>boolean</td><td><code>false</code></td><td>Enabled by default for players who have never toggled it</td></tr><tr><td><code>conflicts_with</code></td><td>string or list</td><td><code>[]</code></td><td>IDs of templates to disable when this one is enabled</td></tr><tr><td><code>path</code></td><td>string</td><td><code>""</code></td><td>Path to the pack. Accepts absolute paths, paths relative to <code>template_packs/</code>, or paths relative to the Nexo data folder. Defaults to <code>template_packs/&#x3C;id></code></td></tr><tr><td><code>empty</code></td><td>boolean</td><td><code>false</code></td><td>The template has no pack and sends nothing. Useful as a "none" option in a cycle, or as a setting read through <code>%nexo_multipack_&#x3C;id>%</code></td></tr><tr><td><code>priority</code></td><td>integer</td><td><code>0</code></td><td>Where the pack sits in the stack. Higher is applied on top, the main Nexo pack is <code>0</code> and negative values go below it. Templates with the same priority keep the order they are listed in</td></tr></tbody></table>
 
 ## Pack folder structure
 

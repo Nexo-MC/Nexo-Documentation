@@ -174,16 +174,22 @@ Since it is a quite rspecial mechanic, it has its [dedicated tutorial page](cust
 
 ### Harvesting
 
-Harvesting allows you to recolt and replant automatically wheat in a certain radius.
+Harvesting lets you right-click with an item to harvest and replant every fully grown crop in a certain radius.\
+It works on wheat, carrots, potatoes, beetroots, nether wart, cocoa and sweet berry bushes.
 
 ```yaml
 myitem:
   Mechanics:
     harvesting:
-      cooldown: 10000 # 10 seconds between usages
+      cooldown: 10s # time between usages
       radius: 5 # blocks surrounding the clicked block
       height: 3 # high
+      scale_with_fortune: false # use the item's Fortune for the drops
+      lower_item_durability: true # damage the item when harvesting
+      scale_durability_usage: true # one durability per crop instead of one per use
 ```
+
+Harvesting fires the normal break and place events for every crop, so protection plugins are respected and plugins like Jobs reward it.
 
 ### Smelting
 

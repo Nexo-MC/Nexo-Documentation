@@ -120,16 +120,27 @@ Pack:
 
 ### Hiding Scoreboard & Tablist
 
-This option lets you hide the red scoreboard numbers.
+These options hide the red scoreboard numbers, and the dark background behind the sidebar and the tablist.
 
 ```yaml
-hide_scoreboard_numbers: true
-hide_scoreboard_background: true
+Misc:
+  hide_scoreboard_numbers: true
+  hide_scoreboard_background: true
+  hide_tablist_background: true
 ```
 
-{% hint style="danger" %}
-This might not work for 1.21.8+ servers due to changes in core shaders by Mojang
-{% endhint %}
+### Tooltip Line Splitting (26.4+)
+
+26.4 clients wrap item names and lore that are wider than 170 pixels, and split lore on newlines.\
+Turn this off if your lore uses shifts to line up glyphs, as wrapping breaks that layout.
+
+```yaml
+Misc:
+  tooltip_split_lines: true
+```
+
+Items can override this with `split_lines` in the `tooltip_display`-component, see [components.md](items/components.md "mention").\
+Clients before 26.4 never wrap tooltips, so the option does nothing there
 
 ## Nexo Inventory
 

@@ -217,6 +217,11 @@ MechanicFactory consists of parsing method for global Mechanic properties & link
 **NexoBlockInteractEvent** and **NexoFurnitureInteractEvent** have a `canToggleLight` result, which decides if the interaction toggles a toggleable [block light](../mechanics/custom-block-mechanics/custom-block-light.md) or [furniture light](../mechanics/furniture-mechanic/light-mechanic.md).\
 Set it to `DENY` to stop the light from toggling without cancelling the interaction.
 
+#### Punching furniture
+
+**NexoFurnitureDamageEvent** is called every time a player punches a furniture, with `instaBreak` set when that hit breaks it.\
+Cancelling it stops the hit, and with it the break. It starts out cancelled when a protection plugin does not let the player break there.
+
 ## Custom PackServer
 
 If you want a PackServer type that Nexo does not provide, you can make an addon that registers one. Make a class that extends `NexoPackServer` and override the methods you need.
