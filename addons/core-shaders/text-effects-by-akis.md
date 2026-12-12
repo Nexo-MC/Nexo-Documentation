@@ -30,30 +30,19 @@ Use the hex code as the color of your text, for example with MiniMessage:
 
 ## Effects and their hex codes
 
-| **Effect**           | **Hex Color** |
-| -------------------- | ------------- |
-| White, no shadow     | `#4E5C24`     |
-| Rainbow              | `#E6FFFE`     |
-| Wave                 | `#E6FFFA`     |
-| Rainbow wave         | `#E6FBFE`     |
-| Jump                 | `#E6FBFA`     |
-| Rainbow jump         | `#E6F7FE`     |
-| Blink                | `#E6F7FA`     |
-| Outline              | `#E6F3FE`     |
-| Rainbow outline      | `#E6F3FA`     |
-| Gradient             | `#E6EFFE`     |
-| Purple 3D            | `#E6EFFA`     |
-| Orange 3D            | `#E6EBFE`     |
-| Flowing colors       | `#E6EBFA`     |
-| Glow                 | `#E6E7FE`     |
-| Gold shine, sparkle  | `#E6E7FA`     |
-| Shake                | `#E6E3FE`     |
-| Glitch               | `#E6E3FA`     |
-| Sway                 | `#E6DFFE`     |
-| Pulse                | `#E6DFFA`     |
-| Pink shadow          | `#E6DBFE`     |
-| Chromatic aberration | `#E6DBFA`     |
-| Bounce               | `#E6D7FE`     |
+| **Effect**       | **Hex Color** | **Effect**           | **Hex Color** |
+| ---------------- | ------------- | -------------------- | ------------- |
+| White, no shadow | `#4E5C24`     | Orange 3D            | `#E6EBFE`     |
+| Rainbow          | `#E6FFFE`     | Flowing colors       | `#E6EBFA`     |
+| Wave             | `#E6FFFA`     | Glow                 | `#E6E7FE`     |
+| Rainbow wave     | `#E6FBFE`     | Gold shine, sparkle  | `#E6E7FA`     |
+| Jump             | `#E6FBFA`     | Shake                | `#E6E3FE`     |
+| Rainbow jump     | `#E6F7FE`     | Glitch               | `#E6E3FA`     |
+| Blink            | `#E6F7FA`     | Sway                 | `#E6DFFE`     |
+| Outline          | `#E6F3FE`     | Pulse                | `#E6DFFA`     |
+| Rainbow outline  | `#E6F3FA`     | Pink shadow          | `#E6DBFE`     |
+| Gradient         | `#E6EFFE`     | Chromatic aberration | `#E6DBFA`     |
+| Purple 3D        | `#E6EFFA`     | Bounce               | `#E6D7FE`     |
 
 ## Changing effects
 
